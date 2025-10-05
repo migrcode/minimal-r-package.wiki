@@ -15,6 +15,13 @@ system("R CMD build myutils")
 system("R CMD INSTALL myutils_0.1.0.tar.gz")
 ```
 
+# Usage
+
+```r
+library(myutils)
+myutils::fancy_color_palette()
+```
+
 # How to update library
 
 1. Edit your code and keep NAMESPACE file in sync. If you add new functions in /R, add them in the NAMESPACE file as well. 
