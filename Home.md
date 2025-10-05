@@ -4,7 +4,7 @@
 * Download the files from this repo
 * Set your working directory to the main directory of the downloaded files
 ```r
-setwd(r"(C:\Users\johndoe\r\\myutils)")
+setwd(r"(C:\Users\johndoe\r\myutils)")
 ```
 * Build the library
 ```r
@@ -28,7 +28,7 @@ Version: 0.1.1
 
 3. Build and install from parent of myutils/
 ```r
-setwd(r"(C:\Users\johndoe\r\\myutils)")
+setwd(r"(C:\Users\johndoe\r\myutils)")
 system("R CMD build myutils")
 system("R CMD INSTALL myutils_0.1.1.tar.gz")
 ```
